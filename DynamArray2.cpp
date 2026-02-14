@@ -11,7 +11,7 @@ int main(){
     // Dynamically allocated string array
     string *array = new string[SIZE];
     
-    array* = ["Bob", "Jeff", "Darwin", "Sam", "Jordan"];
+    array[] = {"Bob", "Jeff", "Darwin", "Sam", "Jordan"};
 
     return 0;
 }
