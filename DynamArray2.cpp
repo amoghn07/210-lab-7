@@ -22,6 +22,10 @@ int main(){
     cout << "Original array: ";
     displayArray(array);
 
+    cout << "\nReversed array: ";
+    displayArray(reverseArray(array));
+
+    delete[] array;
     return 0;
 }
 
@@ -33,10 +37,10 @@ void displayArray(string* arr){
 }
 
 string *reverseArray(string* arr){
-    //reversing array by swapping elements on opposite ends
+    string *reversedArr = new string[SIZE];    
     for (int i = 0; i < SIZE; i++){ 
-        string temp = *(arr + i);
-        *(arr + i) = *(arr + SIZE - 1 - i);
-        *(arr + SIZE - 1 - i) = temp;
+        *(reversedArr + i) = *(arr + SIZE - 1 - i);
     }
+    return reversedArr;
+    delete[] reversedArr; 
 }
